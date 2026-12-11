@@ -1,0 +1,12 @@
+
+DOCUMENT: baseline-policy.txt
+RESULT TYPE: PolicyExtraction
+CLIENT CALLS: 1
+
+DOCUMENT: missing-endorsements.txt
+RESULT TYPE: RetryFutileEscalation
+CLIENT CALLS: 1
+CATEGORY: missing_source
+FIELD: endorsements
+PATTERN: endorsements_absent
+REASON: Field 'endorsements' returned null — the source document does not contain this information. Retry is futile; escalate to human review.
