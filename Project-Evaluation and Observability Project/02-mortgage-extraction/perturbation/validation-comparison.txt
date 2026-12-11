@@ -1,0 +1,21 @@
+
+DOCUMENT: baseline-income.txt
+STATED TOTAL: 9642.17
+{
+  "consistent": true,
+  "discrepancies": []
+}
+
+DOCUMENT: perturbed-income.txt
+STATED TOTAL: 11000.00
+{
+  "consistent": false,
+  "discrepancies": [
+    {
+      "field": "total_monthly_income",
+      "calculated": 9642.17,
+      "stated": 11000.0,
+      "delta": -1357.83
+    }
+  ]
+}
