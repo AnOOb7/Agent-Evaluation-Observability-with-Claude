@@ -1,0 +1,50 @@
+--- "/workspace/Project-Evaluation and Observability Project/03-supply-chain/perturbation/baseline-briefing.txt"	2026-12-11 15:07:34.138528442 +0000
++++ "/workspace/Project-Evaluation and Observability Project/03-supply-chain/perturbation/modified-briefing.txt"	2026-12-11 15:09:13.331364149 +0000
+@@ -1,5 +1,5 @@
++Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 4791.42it/s]
+ Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+-Loading weights:   0%|          | 0/103 [00:00<?, ?it/s]Loading weights: 100%|██████████| 103/103 [00:00<00:00, 4568.04it/s]
+ # Supply Chain Risk Briefing — Meridian
+ 
+ ## Well-Established
+@@ -26,11 +26,20 @@
+ 
+ ### late_shipment_count  _[single source only]_
+ - Reported values by source:
+-    - 11.0 shipments — logistics (as of 2026-04-05)
++    - 2.0 shipments — logistics (as of 2026-04-05)
+ 
+ | Metric | Value | As of | Source |
+ | --- | --- | --- | --- |
+-| late_shipment_count | 11.0 shipments | 2026-04-05 | logistics |
++| late_shipment_count | 2.0 shipments | 2026-04-05 | logistics |
++
++### on_time_delivery_rate  _[corroborated across 2 sources]_
++- Reported values by source:
++    - 95.0 percent — supplier_audit (as of 2026-04-10)
++    - 96.0 percent — logistics (as of 2026-04-05)
++
++| Metric | Value | As of | Source |
++| --- | --- | --- | --- |
++| on_time_delivery_rate | 96.0 percent | 2026-04-05 | logistics |
+ 
+ ### port_disruption  _[single source only]_
+ > A 72-hour dockworker strike at the Port of Long Beach beginning March 16, 2026 stranded Meridian Components' inbound container shipments, delaying customer deliveries by an estimated five to nine days. (industry_news, 2026-03-17)
+@@ -41,16 +50,7 @@
+ 
+ 
+ ## Contested
+-### on_time_delivery_rate  _[2 sources, conflicting]_  ⚠️ ESCALATE
+-- escalation: high-impact metric is contested across sources
+-- Reported values by source:
+-    - 95.0 percent — supplier_audit (as of 2026-04-10)
+-    - 78.0 percent — logistics (as of 2026-04-05)
+-
+-| Metric | Value | As of | Source |
+-| --- | --- | --- | --- |
+-| on_time_delivery_rate | 78.0 percent | 2026-04-05 | logistics |
+-
++_none_
+ 
+ ## Incomplete
+ ### production_capacity_utilization  _[missing source: no source reported this metric]_  ⚠️ ESCALATE
