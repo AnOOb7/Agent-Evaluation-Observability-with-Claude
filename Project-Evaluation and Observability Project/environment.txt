@@ -1,0 +1,5 @@
+Python 3.13.0
+Linux 0cbc70a00abddccd4c9ecdacaa3d2eff1a13dca2-6b8db57bfc-96zvg 6.6.97+ #1 SMP Fri Aug 22 11:53:37 UTC 2025 x86_64 GNU/Linux
+pytest 9.2.0
+mypy 2.4.1 (compiled: yes)
+ruff 0.17.7
